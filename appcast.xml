@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>JUJU Movie Changer</title>
+    <link>https://github.com/mikeparsonstv-rgb/JUJU-Movie-Changer-release</link>
+    <description>Updates for JUJU Movie Changer (direct download).</description>
+    <language>en</language>
+    <!-- ITEMS -->
+    <item>
+      <title>Version 1.0 (1)</title>
+      <pubDate>Mon, 30 Nov 2026 23:47:23 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>JUJU Movie Changer 1.0</h3>
+<ul>
+<li>The smallest possible change to a finished movie, everything else kept, and proof: timecode, reel, track names and languages, picture tags, track strip, captions, subtitles, Ad-ID, iTunes tags and MXF header metadata.</li>
+<li>Every change is classed before it's written (H header only, L sample-copy, C expert) and verified after, with each check naming its reader: JUJU MovieCore, AVFoundation, and ffprobe, MediaInfo and ExifTool when installed. A PDF report is written beside every output.</li>
+<li>Lossless insert, drop-in, cut, split and join; Smart Cut for long-GOP H.264 and HEVC; MXF inspection, editing, rewrap and AS-11 delivery; an AS-11 X6 check for UK commercials.</li>
+<li>Helper Tools installs FFmpeg, MediaInfo, ExifTool and bmx in one step.</li>
+<li>Updates arrive in the app: JUJU Movie Changer ▸ Check for Updates….</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/mikeparsonstv-rgb/JUJU-Movie-Changer-release/releases/download/v1.0-1/JUJU-Movie-Changer-1.0-1.zip" type="application/octet-stream" sparkle:edSignature="Vrh36PGInUQJdSniOc1MOI/YBVKf0UMRyeVm0XcSYSeNgaODePLq2CO3q90grmGXK0HynOO842s9Pmjg1OLRAA==" length="10923079"/>
+    </item>
+  </channel>
+</rss>
